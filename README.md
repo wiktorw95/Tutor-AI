@@ -1,6 +1,8 @@
 
 # Tutor-AI
 
+Developer: Wiktor WIlk
+
 ## Overview
 
 Tutor-AI is an educational AI model designed to support
