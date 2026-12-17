@@ -3,37 +3,38 @@
 
 ![Status](https://img.shields.io/badge/Status-In%20Development-orange)
 ![Domain](https://img.shields.io/badge/Domain-NLP-blue)
-![Language](https://img.shields.io/badge/Language-Python-blue)
 
-Model językowy wspomagający samodzielną naukę programowania
-z wykorzystaniem metody sokratycznej.
+Projekt badawczo-rozwojowy dotyczący generowania wskazówek
+dydaktycznych metodą sokratyczną z wykorzystaniem LLM.
 
 ## Kamień milowy 01 – Wybór tematu i określenie zakresu
 
 ### 1. Temat i cel projektu
 
-**Tytuł roboczy:** Generowanie sokratycznych wskazówek
-dydaktycznych na podstawie pytań i kodu źródłowego studentów.
+**Tytuł roboczy:** Rozwój i ewaluacja modelu językowego
+generującego sokratyczne wskazówki dydaktyczne
+na podstawie pytań i kodu źródłowego studentów.
 
-Celem projektu jest dostosowanie istniejącego modelu językowego
-do wspomagania samodzielnej nauki programowania. Model będzie
-generował pytania i wskazówki naprowadzające, zamiast podawać
-gotowe rozwiązania.
+Projekt bazuje na istniejącym rozwiązaniu
+[PJA-Sensei-AI](https://github.com/PJASensei-Flipped-Classroom/PJA-Sensei-AI/tree/feature/cloud-local-llm-switch).
 
-Projekt stanowi rozwinięcie koncepcji modułu AI projektu
-[PJA-Sensei-AI](https://github.com/PJASensei-Flipped-Classroom/PJA-Sensei-AI/tree/feature/cloud-local-llm-switch),
-ograniczone do zagadnień przetwarzania języka naturalnego.
+Głównym celem jest analiza, rozwój oraz ewaluacja
+komponentu odpowiedzialnego za generowanie odpowiedzi
+przy użyciu dużych modeli językowych.
+
+Model ma wspierać samodzielną naukę programowania
+poprzez generowanie pytań i wskazówek naprowadzających,
+zamiast podawania gotowych rozwiązań.
 
 ### 2. Definicja problemu NLP
 
-- **Zadanie NLP:** warunkowe generowanie tekstu
-  (Conditional Text Generation).
-- **Zastosowanie:** wsparcie studentów podczas samodzielnego
-  rozwiązywania problemów programistycznych.
+- **Zadanie NLP:** warunkowe generowanie tekstu.
+- **Zastosowanie:** wsparcie studentów podczas
+  samodzielnego rozwiązywania zadań programistycznych.
 - **Wejście:** pytanie studenta w języku angielskim,
   opcjonalnie zawierające fragment kodu Python.
-- **Wyjście:** kontekstowa wskazówka lub pytanie naprowadzające
-  w języku angielskim, bez podawania gotowego rozwiązania.
+- **Wyjście:** kontekstowa wskazówka dydaktyczna
+  lub pytanie naprowadzające w języku angielskim.
 
 #### Przykład ilustracyjny
 
@@ -44,93 +45,90 @@ ograniczone do zagadnień przetwarzania języka naturalnego.
 **Oczekiwane wyjście:**
 
 > What condition should stop the recursive calls?
-> Does each subsequent call bring you closer to that condition?
+> Does each subsequent call bring you closer
+> to satisfying that condition?
 
-### 3. Granice projektu
+### 3. Zakres projektu
 
 W zakresie projektu:
 
-- Przygotowanie danych dydaktycznych.
-- Dostosowanie zachowania istniejącego modelu językowego.
-- Generowanie wskazówek metodą sokratyczną.
-- Obsługa podstawowych problemów programistycznych w Pythonie.
-- Ewaluacja poprawności i jakości generowanych odpowiedzi.
+- Analiza istniejącego komponentu AI PJA-Sensei-AI.
+- Rozwój mechanizmu generowania odpowiedzi sokratycznych.
+- Dostosowanie zachowania modelu językowego.
+- Testowanie modelu na zewnętrznych przykładach.
+- Ewaluacja jakości generowanych odpowiedzi.
 
 Poza zakresem projektu:
 
-- Implementacja frontendu, backendu i API.
-- Automatyczne wykonywanie kodu źródłowego.
+- Rozwój frontendu i backendu aplikacji.
+- Integracja z dodatkowymi platformami edukacyjnymi.
 - Trenowanie dużego modelu językowego od podstaw.
-- Obsługa wszystkich języków naturalnych i programowania.
+- Automatyczne wykonywanie kodu źródłowego.
 
-### 4. Wstępne sprawdzenie danych
+### 4. Źródła danych
 
-#### Źródło i dostęp
+#### Główne źródło – PJA-Sensei-AI
 
-Główne źródło danych:
+Podstawą projektu będzie istniejące repozytorium
+PJA-Sensei-AI, w szczególności jego komponent AI.
+
+Potencjalnie wykorzystane zostaną:
+
+- Istniejące prompty systemowe.
+- Scenariusze dydaktyczne.
+- Przykładowe problemy programistyczne.
+- Przypadki testowe modelu językowego.
+
+Materiały zostaną zweryfikowane pod kątem przydatności
+do zadania NLP oraz możliwości ich ponownego wykorzystania.
+
+#### Dodatkowe źródło – Hugging Face
 
 [PACT – Socratic Coding Tutor](https://huggingface.co/datasets/AndreiSobo/PACT-Socratic-Coding-Tutor)
 
-- Liczba rekordów: 227.
+- Liczba rekordów: około 227.
 - Język: angielski.
-- Format plików: Parquet.
-- Struktura danych: wiadomości system, user i assistant.
-- Dziedzina: programowanie w Pythonie i algorytmika.
-- Dostęp: publiczny.
-- Deklarowana licencja: MIT.
+- Format: konwersacyjny.
+- Dziedzina: programowanie i algorytmika.
+- Odpowiedzi referencyjne: syntetyczne wskazówki sokratyczne.
 
-Zbiór zawiera syntetyczne przykłady problemów programistycznych,
-błędnych prób rozwiązania oraz referencyjnych wskazówek
-sokratycznych.
+Zbiór zostanie wykorzystany przede wszystkim jako
+zewnętrzne źródło przykładów ewaluacyjnych.
 
-Dodatkowym potencjalnym źródłem danych są scenariusze
-dydaktyczne projektu PJA-Sensei-AI, pod warunkiem
-uzyskania zgody na ich wykorzystanie.
+Pozwoli sprawdzić, czy model poprawnie interpretuje
+problemy programistyczne oraz generuje odpowiedzi
+zgodne z metodą sokratyczną.
 
-#### Wstępna ocena przydatności
+Wstępnie zidentyfikowane przykłady dotyczą między innymi
+operacji na napisach, listach, liczbach i strukturach danych.
+Pełna przydatność odpowiedzi wymaga dalszej weryfikacji.
 
-Na podstawie publicznego podglądu zbioru danych
-zidentyfikowano następujące przykładowe zadania:
-
-| Zadanie | Tematyka | Przydatność tematyczna |
-|---|---|---|
-| Palindrome Number | Operacje na liczbach | Wysoka |
-| Roman To Integer | Konwersja danych | Wysoka |
-| Longest Common Prefix | Przetwarzanie napisów | Wysoka |
-| Valid Parentheses | Struktury danych | Wysoka |
-| Merge Two Sorted Lists | Listy i algorytmy | Wysoka |
-
-Format konwersacyjny oraz tematyka rekordów odpowiadają
-założeniom projektu. Pełna poprawność odpowiedzi
-referencyjnych wymaga dalszej weryfikacji.
-
-#### Ryzyko i plan awaryjny
+### 5. Ryzyko i plan awaryjny
 
 Potencjalne ryzyka:
 
-- Niewielka liczba dostępnych przykładów.
-- Niepoprawne lub zbyt bezpośrednie odpowiedzi syntetyczne.
-- Powtarzające się warianty tych samych zadań.
-- Ograniczenia wynikające z praw do danych źródłowych.
+- Niewystarczająca liczba przypadków testowych.
+- Niska jakość syntetycznych odpowiedzi referencyjnych.
+- Generowanie gotowych rozwiązań przez model.
+- Ograniczenia dostępu do materiałów źródłowych.
 
-W przypadku niewystarczającej liczby lub jakości danych
+W przypadku niewystarczającej jakości dostępnych danych
 zostanie przygotowany autorski zbiór problemów
-programistycznych wraz ze zweryfikowanymi wskazówkami
+programistycznych wraz z oczekiwanymi wskazówkami
 sokratycznymi.
 
-### 5. Status projektu
+### 6. Status projektu
 
-- [x] Wybór tematu projektu.
-- [x] Definicja problemu NLP.
-- [x] Określenie granic projektu.
-- [x] Identyfikacja źródła danych.
-- [x] Wstępna ocena tematyki i formatu danych.
-- [ ] Szczegółowa weryfikacja odpowiedzi referencyjnych.
+- [x] Wybór tematu.
+- [x] Określenie problemu NLP.
+- [x] Określenie zakresu.
+- [x] Identyfikacja potencjalnych źródeł danych.
+- [ ] Weryfikacja materiałów i rekordów.
 - [ ] Dobór metod i metryk.
-- [ ] Przygotowanie modelu.
+- [ ] Analiza istniejącego rozwiązania.
+- [ ] Rozwój komponentu AI.
 - [ ] Ewaluacja wyników.
 
 ---
 
-Projekt realizowany w ramach przedmiotu
-Przetwarzanie Języka Naturalnego – PJATK 2026/2027.
+PJATK | Przetwarzanie Języka Naturalnego | 2026/2027
