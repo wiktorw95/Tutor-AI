@@ -117,18 +117,6 @@ zostanie przygotowany autorski zbiór problemów
 programistycznych wraz z oczekiwanymi wskazówkami
 sokratycznymi.
 
-### 6. Status projektu
-
-- [x] Wybór tematu.
-- [x] Określenie problemu NLP.
-- [x] Określenie zakresu.
-- [x] Identyfikacja potencjalnych źródeł danych.
-- [ ] Weryfikacja materiałów i rekordów.
-- [ ] Dobór metod i metryk.
-- [ ] Analiza istniejącego rozwiązania.
-- [ ] Rozwój komponentu AI.
-- [ ] Ewaluacja wyników.
-
 ---
 
 PJATK | Przetwarzanie Języka Naturalnego | 2026/2027
