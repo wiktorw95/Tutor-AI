@@ -1,5 +1,5 @@
 
-# SocraticLM
+# Tutor-AI
 
 ![Status](https://img.shields.io/badge/Status-In%20Development-orange)
 ![Domain](https://img.shields.io/badge/Domain-NLP-blue)
