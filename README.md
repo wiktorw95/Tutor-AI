@@ -7,7 +7,7 @@
 Projekt badawczo-rozwojowy dotyczący generowania wskazówek
 dydaktycznych metodą sokratyczną z wykorzystaniem LLM.
 
-## Kamień milowy 01 – Wybór tematu i określenie zakresu
+## Milestone 01 – Wybór tematu i określenie zakresu
 
 ### 1. Temat i cel projektu
 
@@ -67,7 +67,7 @@ Poza zakresem projektu:
 
 ### 4. Źródła danych
 
-#### Główne źródło – PJA-Sensei-AI
+#### Główne źródło
 
 Podstawą projektu będzie istniejące repozytorium
 PJA-Sensei-AI, w szczególności jego komponent AI.
